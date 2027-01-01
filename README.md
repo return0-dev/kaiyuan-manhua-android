@@ -23,14 +23,18 @@
 
 最新版本发布在 [Releases](https://github.com/return0-dev/kaiyuan-manhua-android/releases) 页面：
 
-- **[v1.1.81](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.81)**：附件 `kaiyuan-manhua-1.1.81.apk`（即开元漫画 1.1.81 安装包）
-- 版本：1.1.81（versionCode 83），包名 `cn.liye.reader`，支持 Android 8.0 及以上
+- **[v1.1.82](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.82)**：附件 `kaiyuan-manhua-1.1.82.apk`（即开元漫画 1.1.82 安装包）
+- 版本：1.1.82（versionCode 84），包名 `cn.liye.reader`，支持 Android 8.0 及以上
 - APK 大小：690,759 字节
-- SHA-256：`813d3f2132ff0dbee50bf220efa124542912db5ea91c9884d262b2f84a637ffb`
+- SHA-256：`63569807864e743fedfef36f3956fc6e91e197338ff5fc85a64afbcc9ede8821`
 
-下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.81 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
+下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.82 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
 
 ## 更新日志
+
+### 1.1.82
+
+- **收藏同步新增「反向同步」**：登录禁漫 / 哔咔账号后会自动把账号里的收藏拉到本机书架；「阅读设置」新增「从禁漫账号同步收藏到书架」「从哔咔账号同步收藏到书架」，账号面板里也可触发「把账号收藏同步到书架」按钮。开启「收藏同步…账号」开关时会先把账号收藏拉到书架，之后每次进入应用后台自动拉取一次；在应用里收藏 / 取消收藏仍会同步到账号。只新增，不会删除本机已有的收藏。
 
 ### 1.1.81
 
