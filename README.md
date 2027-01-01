@@ -23,14 +23,19 @@
 
 最新版本发布在 [Releases](https://github.com/return0-dev/kaiyuan-manhua-android/releases) 页面：
 
-- **[v1.1.88](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.88)**：附件 `kaiyuan-manhua-1.1.88.apk`（即开元漫画 1.1.88 安装包）
-- 版本：1.1.88（versionCode 90），包名 `cn.liye.reader`，支持 Android 8.0 及以上
+- **[v1.1.89](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.89)**：附件 `kaiyuan-manhua-1.1.89.apk`（即开元漫画 1.1.89 安装包）
+- 版本：1.1.89（versionCode 91），包名 `cn.liye.reader`，支持 Android 8.0 及以上
 - APK 大小：703,047 字节
-- SHA-256：`ae5d7d7f20f939c7c62d67de032bf655045872021ecb85370e9defc4093eafd3`
+- SHA-256：`dc34986be02d18d1c445242db3c31601713636241aa47d1431c09f68d34401da`
 
-下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.88 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
+下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.89 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
 
 ## 更新日志
+
+### 1.1.89
+
+- **书架顶部的标签栏（收藏 / 历史 / 本地 / 管理）固定住**：在书架列表里上滑翻看时，这条栏不再跟着滚走，随时可以切换标签或点「管理」。
+- **书架顶部的收藏数量改成显示总本数**：例如「共 254 部 · 1 个合集（6 本）· 248 部散装收藏」，合集里的 6 本和合集外的 248 本都算在总数里，不会再看起来像少算了一本。
 
 ### 1.1.88
 
