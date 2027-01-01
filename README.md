@@ -23,14 +23,18 @@
 
 最新版本发布在 [Releases](https://github.com/return0-dev/kaiyuan-manhua-android/releases) 页面：
 
-- **[v1.1.84](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.84)**：附件 `kaiyuan-manhua-1.1.84.apk`（即开元漫画 1.1.84 安装包）
-- 版本：1.1.84（versionCode 86），包名 `cn.liye.reader`，支持 Android 8.0 及以上
+- **[v1.1.85](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.85)**：附件 `kaiyuan-manhua-1.1.85.apk`（即开元漫画 1.1.85 安装包）
+- 版本：1.1.85（versionCode 87），包名 `cn.liye.reader`，支持 Android 8.0 及以上
 - APK 大小：817,801 字节
-- SHA-256：`184bf5504d66d319b489c89bb162735a4515f43236aa8239dc7b9b4a2242623a`
+- SHA-256：`4388050840e7811152f76f27bcd71e9b9927e4a48dacddbc5af6e36456768be8`
 
-下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.84 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
+下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.85 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
 
 ## 更新日志
+
+### 1.1.85
+
+- **收藏同步修复：从禁漫 / 哔咔账号读取收藏时数量不全。** 旧实现按接口给的总页数（禁漫是 ceil(total/20)）提前结束，页大小或 total 与实际不符时后面的页就不会再请求；而且禁漫只读了「全部」这一个收藏夹。现在：禁漫先读「全部」，再把每个自定义收藏夹都读一遍，逐页翻到空页为止（不再相信总页数），按作品去重；哔咔同样读到空页为止。某一页读取失败只跳过那一页，已读到的照样保留，并提示有几页没读到。
 
 ### 1.1.84
 
