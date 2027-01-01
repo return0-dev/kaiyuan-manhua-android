@@ -23,14 +23,20 @@
 
 最新版本发布在 [Releases](https://github.com/return0-dev/kaiyuan-manhua-android/releases) 页面：
 
-- **[v1.1.83](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.83)**：附件 `kaiyuan-manhua-1.1.83.apk`（即开元漫画 1.1.83 安装包）
-- 版本：1.1.83（versionCode 85），包名 `cn.liye.reader`，支持 Android 8.0 及以上
+- **[v1.1.84](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.84)**：附件 `kaiyuan-manhua-1.1.84.apk`（即开元漫画 1.1.84 安装包）
+- 版本：1.1.84（versionCode 86），包名 `cn.liye.reader`，支持 Android 8.0 及以上
 - APK 大小：817,801 字节
-- SHA-256：`5827f2280a2a842b1fc2461cdab527bfc1cd7af527f390469694dcac8ae4d7ba`
+- SHA-256：`184bf5504d66d319b489c89bb162735a4515f43236aa8239dc7b9b4a2242623a`
 
-下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.83 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
+下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.84 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
 
 ## 更新日志
+
+### 1.1.84
+
+- **修复：书架搜索出来的漫画不能左滑。** 现在搜索结果里的每一部漫画也支持左滑，行的右侧会露出红色「删除」按钮。
+- 收藏的漫画点删除会先确认，再取消收藏（开着收藏同步时同样同步到账号，阅读进度保留）；只有本地副本的漫画会先确认，再删除本地漫画。
+- 点一下这一行或往右滑可以把按钮收回去。
 
 ### 1.1.83
 
