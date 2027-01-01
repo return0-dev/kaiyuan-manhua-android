@@ -23,14 +23,20 @@
 
 最新版本发布在 [Releases](https://github.com/return0-dev/kaiyuan-manhua-android/releases) 页面：
 
-- **[v1.1.94](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.94)**：附件 `kaiyuan-manhua-1.1.94.apk`（即开元漫画 1.1.94 安装包）
-- 版本：1.1.94（versionCode 96），包名 `cn.liye.reader`，支持 Android 8.0 及以上
+- **[v1.1.95](https://github.com/return0-dev/kaiyuan-manhua-android/releases/tag/v1.1.95)**：附件 `kaiyuan-manhua-1.1.95.apk`（即开元漫画 1.1.95 安装包）
+- 版本：1.1.95（versionCode 97），包名 `cn.liye.reader`，支持 Android 8.0 及以上
 - APK 大小：719,431 字节
-- SHA-256：`98d97efd2b50cbb1a2ff9b069b40aa0b60acb68a63c0fece1688bab364aff8c0`
+- SHA-256：`0f9d6936bc6d6d0d568179a7b5881fe05110c1dc976686029b129e5d4edc99ac`
 
-下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.94 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
+下载 APK 后在手机上允许安装未知来源应用即可安装；已安装旧版本可直接覆盖升级。安装 1.1.95 后，应用每次启动会自动检查本仓库最新 Release 并提示更新（也可在「我的 → 检查更新」手动检查）。
 
 ## 更新日志
+
+### 1.1.95
+
+- **「取消隐藏」与「刷新」「换一批」等操作按钮之间拉开间距**：这些按钮都在区块标题行右侧，以前紧挨着没有任何间隔，手指容易点错。现在按钮之间留出 14px，并加大每个按钮的点击区域（高 40px、左右各留 10px）。
+- **「我已年满18周岁」的勾选框改回正常大小**：改回 18px 的小方块，和文字在同一行，不再被输入框样式撑成一大块。
+- **精简首次打开时说明里的权利通知表述**：去掉提及联系渠道的句子。
 
 ### 1.1.94
 
